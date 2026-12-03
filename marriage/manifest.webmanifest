@@ -1,0 +1,19 @@
+{
+  "name": "TEST RCI Marriage",
+  "short_name": "TEST RCI Marriage",
+  "description": "Fruit of Our Union: daily prompts, check-ins, Branches and gatherings for the RCI Marriage Ministry.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F6F3EE",
+  "theme_color": "#F26B0F",
+  "icons": [
+    {
+      "src": "icons/marriage-tab-icon.png",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
