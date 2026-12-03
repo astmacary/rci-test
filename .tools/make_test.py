@@ -4,7 +4,7 @@ ids = json.load(open(sys.argv[3]))
 APPS = {"serve":"serve","productions":"rci-productions","security":"rci-security","ushers":"rci-ushers","worship-arts":"rci-worship-arts","armor-bearers":"rci-armor-bearers","greeters":"rci-greeters","marriage":"rci-marriage"}
 SITES = {"/sites/RCIUsherDept.-UsherSchedule":"/sites/RCITest-Ushers","/sites/RCIServe":"/sites/RCITest-Serve","/sites/RCIProductions":"/sites/RCITest-Productions","/sites/RCISecurity":"/sites/RCITest-Security","/sites/RCIArmorBearers":"/sites/RCITest-ArmorBearers","/sites/RCIGreeters":"/sites/RCITest-Greeters","/sites/RCIMusicDept":"/sites/RCITest-Worship","/sites/RCIMarriage":"/sites/RCITest-Marriage"}
 SKIP = {".git","node_modules","push-server","test","tests"}
-BANNER = '<div id="rci-test-banner" style="position:fixed;left:0;right:0;bottom:0;z-index:2147483647;background:#F26B0F;color:#fff;font:700 12px/1.2 system-ui,sans-serif;text-align:center;padding:4px 6px calc(4px + env(safe-area-inset-bottom));letter-spacing:.08em;pointer-events:none">TEST — practice data, nothing is sent</div>'
+BANNER = '<div id="rci-test-banner" style="position:fixed;left:0;right:0;top:0;z-index:2147483647;background:#F26B0F;color:#fff;font:700 12px/1.2 system-ui,sans-serif;text-align:center;padding:calc(4px + env(safe-area-inset-top)) 6px 4px;letter-spacing:.08em;pointer-events:none">TEST — practice data, nothing is sent</div>'
 def tx(text, folder, name):
     for a,b in SITES.items(): text = text.replace(a, b)
     for o,n in ids.items(): text = text.replace(o, n)
